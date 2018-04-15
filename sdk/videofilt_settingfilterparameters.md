@@ -205,7 +205,7 @@ samples frames from the source according to timestamp, so that the video
 still plays at the same speed. This is done by choosing the source frame
 that corresponds to the time of the center of each output frame:
 
-![](pics/vfframetiming.png)
+[[/images/vfframetiming.png]]
 
 In most cases, the default behavior provides sensible and predictable
 behavior. Occasionally, though, it may be desirable to directly control

@@ -42,7 +42,7 @@ difficult to follow. Here is an example, where we have a blur filter
 followed by a bob doubler filter, and finally some edits on the
 timeline:
 
-![](pics/vfframetiming2.png)
+[[/images/vfframetiming2.png]]
 
 Here we have a blur filter that processes frames 1:1, a bob doubler
 which produces two output frames for each source frame, and edits in the
