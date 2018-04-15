@@ -1,1 +1,1 @@
-[SDK 1.2 import (no changes for now)](sdk\index.md)
+[SDK 1.2 import (no changes for now)](index)
