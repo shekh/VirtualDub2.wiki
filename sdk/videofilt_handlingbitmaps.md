@@ -5,7 +5,7 @@ Handling bitmaps
 Images are passed in and out of video filters through the `VFBitmap`
 structure. Each `VFBitmap` represents an image as follows:
 
-![](pics/vfbitmap.png)
+![](/images/vfbitmap.png)
 
 The image is stored as a series of sequential scanlines, where each
 scanline consists of a series of pixels. Individual fields in `VFBitmap`
